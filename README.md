@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [_done](https://underscoredone.com/) - Pay-per-use REST APIs that give AI agents real-world actions (lookups, OCR, screenshots, and more) with no accounts or API keys.
 
 
 ## Learning resources
